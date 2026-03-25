@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#111111"/>
+  <!-- Roof shape -->
+  <path d="M256 100 L420 250 L390 250 L390 400 L122 400 L122 250 L92 250 Z" fill="none" stroke="#FA6800" stroke-width="28" stroke-linejoin="round"/>
+  <!-- NE text -->
+  <text x="256" y="355" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="150" fill="#FFFFFF" letter-spacing="-5">NE</text>
+  <!-- Orange accent line under roof peak -->
+  <line x1="200" y1="165" x2="312" y2="165" stroke="#FA6800" stroke-width="12" stroke-linecap="round"/>
+</svg>

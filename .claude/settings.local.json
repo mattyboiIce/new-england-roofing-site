@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"BreadcrumbList\\\\|AboutPage\\\\|ContactPage\\\\|ImageGallery\" /Users/matthewmarshall/Documents/code-projects/sherpa-client-sites/new-england-roofing-site/src/app/*/page.tsx)",
+      "Bash(grep -n \"generateMetadata\\\\|metadata\\\\|BreadcrumbList\\\\|@type.*Service\\\\|@type.*FAQPage\" /Users/matthewmarshall/Documents/code-projects/sherpa-client-sites/new-england-roofing-site/src/app/services/[slug]/page.tsx)",
+      "Bash(grep -c \"canonical\\\\|openGraph\" /Users/matthewmarshall/Documents/code-projects/sherpa-client-sites/new-england-roofing-site/src/app/*/page.tsx)"
+    ]
+  }
+}

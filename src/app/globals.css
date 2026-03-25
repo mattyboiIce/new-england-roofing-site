@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #FA6800;
+  --color-primary-hover: #E05D00;
+  --color-primary-light: #FF8533;
+  --color-black: #000000;
+  --color-dark: #111111;
+  --color-gray-900: #1A1A1A;
+  --color-gray-700: #333333;
+  --color-gray-500: #666666;
+  --color-gray-300: #B3B3B3;
+  --color-gray-100: #F5F5F5;
+  --color-white: #FFFFFF;
+  --color-success: #4CAF7D;
+
+  --font-display: var(--font-raleway), sans-serif;
+  --font-heading: var(--font-raleway), sans-serif;
+  --font-body: var(--font-raleway), sans-serif;
+  --font-ui: var(--font-raleway), sans-serif;
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.12);
+  --shadow-lifted: 0 8px 48px rgba(0, 0, 0, 0.2);
+  --shadow-orange: 0 4px 24px rgba(250, 104, 0, 0.3);
+}
+
+body {
+  background: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fade-up animation */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+.animation-delay-100 {
+  animation-delay: 0.1s;
+}
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+.animation-delay-300 {
+  animation-delay: 0.3s;
+}
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+
+/* CTA pulse */
+@keyframes orange-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(250, 104, 0, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 24px 6px rgba(250, 104, 0, 0.15);
+  }
+}
+
+.animate-orange-pulse {
+  animation: orange-pulse 3s ease-in-out infinite;
+}
+
+/* Scroll reveal */
+.sr {
+  opacity: 0;
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  will-change: opacity, transform;
+}
+
+.sr.sr-up {
+  transform: translateY(40px);
+}
+
+.sr.sr-left {
+  transform: translateX(-40px);
+}
+
+.sr.sr-right {
+  transform: translateX(40px);
+}
+
+.sr.sr-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Marquee scroll */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-scroll 40s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Prose styling for legal/policy pages */
+.prose-custom h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose-custom h3 {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-custom p {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: var(--color-gray-300);
+  margin-bottom: 1rem;
+}
+
+.prose-custom ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.prose-custom li {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: var(--color-gray-300);
+  margin-bottom: 0.5rem;
+}
+
+.prose-custom strong {
+  color: var(--color-white);
+}
+
+.prose-custom a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+
+.prose-custom a:hover {
+  color: var(--color-primary-light);
+}
